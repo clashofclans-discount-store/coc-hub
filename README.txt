@@ -1,0 +1,4 @@
+COC HUB — independent static prototype
+Open index.html locally, or upload index.html and app.js to a NEW GitHub repository and publish using GitHub Pages or Cloudflare Pages (subject to host terms and limits). Do not replace the existing marketplace repository.
+Market and WhatsApp links reuse the existing project. Invite validity has not been checked.
+Base collection starts empty; add authorized screenshots and official copy links via Base Layouts. Local browser storage is not shared across users or devices. Screenshot matching uses a simple difference hash, not AI or guaranteed identification. Cropping and zoom affect scores. No backend or automatic import yet. Esports and strategy buttons open external sources; no live feeds are imported. To build a public shared service, add a database, authenticated admin, authorized content feeds and scheduled jobs. No paid API is used in this prototype.
